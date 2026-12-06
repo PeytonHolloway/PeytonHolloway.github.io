@@ -12,6 +12,14 @@ execute:
   message: false
 ---
 
+![Denver Broncos vs. Tennessee Titans](Titans_at_Broncos_1.png)
+
+*Photo: Tennessee Titans, via Wikimedia Commons.*
+
+
+
+
+
 ```{r}
 #| label: setup
 #| include: false
