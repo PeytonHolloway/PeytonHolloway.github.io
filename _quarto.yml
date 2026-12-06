@@ -1,6 +1,6 @@
 project:
   type: website
-  output-dir: ../PeytonHolloway.github.io
+  output-dir: docs
 
 website:
   title: "Does Starting Up Front Matter in NASCAR?"

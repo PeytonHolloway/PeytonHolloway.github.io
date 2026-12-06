@@ -1,0 +1,12 @@
+season,team,group,games,wins,losses,win_percentage,points_for,points_against,points_per_game,points_allowed_per_game,point_differential_per_game,scoring_offense_rank,scoring_defense_rank,source_url
+2015,Denver Broncos,Super Bowl champion,16,12,4,75.0,355,296,22.1875,18.5,3.6875,19,4,https://www.pro-football-reference.com/teams/den/2015.htm
+2016,New England Patriots,Super Bowl champion,16,14,2,87.5,441,250,27.5625,15.625,11.9375,3,1,https://www.pro-football-reference.com/teams/nwe/2016.htm
+2017,Philadelphia Eagles,Super Bowl champion,16,13,3,81.25,457,295,28.5625,18.4375,10.125,3,4,https://www.pro-football-reference.com/teams/phi/2017.htm
+2018,New England Patriots,Super Bowl champion,16,11,5,68.75,436,325,27.25,20.3125,6.9375,4,7,https://www.pro-football-reference.com/teams/nwe/2018.htm
+2019,Kansas City Chiefs,Super Bowl champion,16,12,4,75.0,451,308,28.1875,19.25,8.9375,5,7,https://www.pro-football-reference.com/teams/kan/2019.htm
+2020,Tampa Bay Buccaneers,Super Bowl champion,16,11,5,68.75,492,355,30.75,22.1875,8.5625,3,8,https://www.pro-football-reference.com/teams/tam/2020.htm
+2021,Los Angeles Rams,Super Bowl champion,17,12,5,70.5882,460,372,27.0588,21.8824,5.1765,7,15,https://www.pro-football-reference.com/teams/ram/2021.htm
+2022,Kansas City Chiefs,Super Bowl champion,17,14,3,82.3529,496,369,29.1765,21.7059,7.4706,1,16,https://www.pro-football-reference.com/teams/kan/2022.htm
+2023,Kansas City Chiefs,Super Bowl champion,17,11,6,64.7059,371,294,21.8235,17.2941,4.5294,15,2,https://www.pro-football-reference.com/teams/kan/2023.htm
+2024,Philadelphia Eagles,Super Bowl champion,17,14,3,82.3529,463,303,27.2353,17.8235,9.4118,7,2,https://www.pro-football-reference.com/teams/phi/2024.htm
+2025,Denver Broncos,2025 Broncos,17,14,3,82.3529,401,311,23.5882,18.2941,5.2941,14,3,https://www.pro-football-reference.com/teams/den/2025.htm

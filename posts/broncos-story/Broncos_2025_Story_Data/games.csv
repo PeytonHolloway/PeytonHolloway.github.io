@@ -1,0 +1,20 @@
+game_number,date,regular_week,stage,opponent,site,qb_starter,nix_started,points_for,points_against,point_margin,result,qb_completions,qb_attempts,qb_completion_pct,qb_pass_yards,qb_pass_td,qb_interceptions,qb_sacks_taken,qb_passer_rating,qb_rush_yards,qb_rush_td,source_url
+1,2025-09-07,1,Regular,TEN,H,Bo Nix,1,20,12,8,W,25,40,62.5,176,1,2,1,60,18,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+2,2025-09-14,2,Regular,IND,A,Bo Nix,1,28,29,-1,L,22,30,73.33,206,3,1,0,111.2,20,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+3,2025-09-21,3,Regular,LAC,A,Bo Nix,1,20,23,-3,L,14,25,56.0,153,1,0,2,87.6,33,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+4,2025-09-29,4,Regular,CIN,H,Bo Nix,1,28,3,25,W,29,42,69.05,326,2,1,0,97.9,7,1,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+5,2025-10-05,5,Regular,PHI,A,Bo Nix,1,21,17,4,W,24,39,61.54,242,1,0,2,87.8,22,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+6,2025-10-12,6,Regular,NYJ,A,Bo Nix,1,13,11,2,W,19,30,63.33,174,1,0,1,90.1,24,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+7,2025-10-19,7,Regular,NYG,H,Bo Nix,1,33,32,1,W,27,50,54.0,279,2,0,2,83.7,48,2,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+8,2025-10-26,8,Regular,DAL,H,Bo Nix,1,44,24,20,W,19,29,65.52,247,4,1,0,117.4,-1,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+9,2025-11-02,9,Regular,HOU,A,Bo Nix,1,18,15,3,W,18,37,48.65,173,2,1,1,68.9,36,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+10,2025-11-06,10,Regular,LV,H,Bo Nix,1,10,7,3,W,16,28,57.14,150,1,2,1,54.2,-2,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+11,2025-11-16,11,Regular,KC,H,Bo Nix,1,22,19,3,W,24,37,64.86,295,0,0,2,89.4,8,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+12,2025-11-30,13,Regular,WAS,A,Bo Nix,1,27,26,1,W,29,45,64.44,321,1,1,1,83.7,16,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+13,2025-12-07,14,Regular,LV,A,Bo Nix,1,24,17,7,W,31,38,81.58,212,0,0,3,89.9,15,1,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+14,2025-12-14,15,Regular,GB,H,Bo Nix,1,34,26,8,W,23,34,67.65,302,4,0,0,134.7,10,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+15,2025-12-21,16,Regular,JAX,H,Bo Nix,1,20,34,-14,L,28,47,59.57,352,1,1,1,81.2,11,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+16,2025-12-25,17,Regular,KC,A,Bo Nix,1,20,13,7,W,26,38,68.42,182,1,1,1,76.9,42,1,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+17,2026-01-04,18,Regular,LAC,H,Bo Nix,1,19,3,16,W,14,23,60.87,141,0,0,4,78.4,49,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+18,2026-01-17,,Divisional,BUF,H,Bo Nix,1,33,30,3,W,26,46,56.52,279,3,1,0,87.1,29,0,https://www.nfl.com/players/bo-nix/stats/logs/2025/
+19,2026-01-25,,AFC Championship,NE,H,Jarrett Stidham,0,7,10,-3,L,17,31,54.84,133,1,1,3,63,23,0,https://www.denverbroncos.com/team/stats/2025/POST
